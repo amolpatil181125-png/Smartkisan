@@ -1,0 +1,1621 @@
+<!DOCTYPE html> 
+<html lang="hi"> 
+<head> 
+    <meta charset="UTF-8"> 
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"> 
+    <meta name="theme-color" content="#2E7D32"> 
+    <meta name="description" content="🌾 Smart Kisan ULTIMATE - AI फसल डॉक्टर, लाइव सैटेलाइट, फसल स्टेज ट्रैकर, वॉयस असिस्टेंट, कृषि उत्पाद और मजदूर बाजार। भारतीय किसानों के लिए सर्वश्रेष्ठ ऐप।"> 
+    <title>🌾 Smart Kisan ULTIMATE - AI कृषि सुपर ऐप 2025</title> 
+     
+    <!-- PWA Manifest --> 
+    <!-- GitHub Pages पर डिप्लॉय करते समय, 'manifest.json' फाइल को रूट डायरेक्टरी में रखें --> 
+    <!-- अभी के लिए, यह inline base64 है, लेकिन अलग फाइल बेहतर है --> 
+    <link rel="manifest" href="data:application/json;base64,ewogICJuYW1lIjogIlNtYXJ0IEtpc2FuIFVsdGltYXRlIiwKICAic2hvcnRfbmFtZSI6ICJLaXNhbiBBSSIsCiAgImRlc2NyaXB0aW9uIjogIkFJIGNyb3AgZG9jdG9yLCBsaXZlIHNhdGVsbGl0ZSwgY3JvcCBzdGFnZSB0cmFja2VyLCB2b2ljZSBhc3Npc3RhbnQiLAogICJzdGFydF91cmwiOiAiLiIsCiAgImRpc3BsYXkiOiAic3RhbmRhbG9uZSIsCiAgImJhY2tncm91bmRfY29sb3IiOiAiI0ZGRkZGRiIsCiAgInRoZW1lX2NvbG9yOiAiIzJFN0QzMiIsCiAgImljb25zIjogWwogICAgewogICAgICAic3JjIjogImRhdGE6aW1hZ2Uvc3ZnK3htbDtiYXNlNjQsUEhOMlp5QjRZV3h1Y3pvaWFIUjBjRG92TDNkM2R5NTNNeTV2Y21jdk1qQXdNQzl6ZG1jaUlIenpaZENDM2c5SWpBZ01DQTFNVElnTlRFWS1qNDhjTVZqZERCbWFXeHNTU0lqTWtVM1JDUXlpQjNhV1IwYUQwYU5URXlJaUJvWldsbmFIUTlJalV4TWlJdlBqeDA1eDRjTTFsVlUwVnpUMnQxWVhKa1pXd3VkMjV1Y3pnaU9pSXpJaUJvWldsbmFIUTlJalV4TWlJdlBqeDBaWGgwSUhnOUlqSTFOaUlnZVQwaU1qVTJJaUJtYjI1MExYTnBlbVU5SWpnNElpQm1hV3hzUFNJam1tWm1JaUIwWlhoMExXRnVZMmh2Y2owaWJXbGtaR3hsSWo0OEwzUmxlSFErUEM5emRtYytQQzl6ZG1jK0lnPT0iLAogICAgICAic2l6ZXMiOiAiNTEyeDUxMiIsCiAgICAgICJ0eXBlIjogImltYWdlL3N2Zyt4bWwiCiAgICB9LAogICAgewogICAgICAic3JjIjogImRhdGE6aW1hZ2Uvc3ZnK3htbDtiYXNlNjQsUEhOMlp5QjRZV3h1Y3pvaWFIUjBjRG92TDNkM2R5NTNNeTV2Y21jdk1qQXdNQzl6ZG1jaUlIenpaZENDM2c5SWpBZ01DQTFNVElnTlRFWS1qNDhjTVZqZERCbWFXeHNTU0lqTWtVM1JDUXlpQjNhV1IwYUQwYU5URXlJaUJvWldsbmFIUTlJalV4TWlJdlBqeDBaWGgwSUhnOUlqSTFOaUlnZVQwaU1qVTJJaUJtYjI1MExYTnBlbVU5SWpnNElpQm1hV3hzUFNJam1tWm1JaUIwWlhoMExXRnVZMmh2Y2owaWJXbGtaR3hsSWo0OEwzUmxlSFErUEM5emRtYytQQzl6ZG1jK0lnPT0iLAogICAgICAic2l6ZXMiOiAiMTkyeDE5MiIsCiAgICAgICJ0eXBlIjogImltYWdlL3N2Zyt4bWwiCiAgICB9LAogICAgewogICAgICAic3JjIjogImRhdGE6aW1hZ2Uvc3ZnK3htbDtiYXNlNjQsUEhOMlp5QjRZV3h1Y3pvaWFIUjBjRG92TDNkM2R5NTNNeTV2Y21jdk1qQXdNQzl6ZG1jaUlIenpaZENDM2c5SWpBZ01DQTFNVElnTlRFWS1qNDhjTVZqZERCbWFXeHNTU0lqTWtVM1JDUXlpQjNhV1IwYUQwYU5URXlJaUJvWldsbmFIUTlJalV4TWlJdlBqeDBaWGgwSUhnOUlqSTFOaUlnZVQwaU1qVTJJaUJtYjI1MExYTnBlbVU5SWpnNElpQm1hV3hzUFNJam1tWm1JaUIwWlhoMExXRnVZMmh2Y2owaWJXbGtaR3hsSWo0OEwzUmxlSFErUEM5emRtYytQQzl6ZG1jK0lnPT0iLAogICAgICAic2l6ZXMiOiAiMTQ0eDE0NCIsCiAgICAgICJ0eXBlIjogImltYWdlL3N2Zyt4bWwiCiAgICB9LAogICAgewogICAgICAic3JjIjogImRhdGE6aW1hZ2Uvc3ZnK3htbDtiYXNlNjQsUEhOMlp5QjRZV3h1Y3pvaWFIUjBjRG92TDNkM2R5NTNNeTV2Y21jdk1qQXdNQzl6ZG1jaUlIenpaZENDM2c5SWpBZ01DQTFNVElnTlRFWS1qNDhjTVZqZERCbWFXeHNTU0lqTWtVM1JDUXlpQjNhV1IwYUQwYU5URXlJaUJvWldsbmFIUTlJalV4TWlJdlBqeDBaWGgwSUhnOUlqSTFOaUlnZVQwaU1qVTJJaUJtYjI1MExYTnBlbVU5SWpnNElpQm1hV3hzUFNJam1tWm1JaUIwWlhoMExXRnVZMmh2Y2owaWJXbGtaR3hsSWo0OEwzUmxlSFErUEM5emRtYytQQzl6ZG1jK0lnPT0iLAogICAgICAic2l6ZXMiOiAiOTZ4OTYiLAogICAgICAidHlwZSI6ICJpbWFnZS9zdmcreG1sIgogICAgfSwKICAgIHsKICAgICAgInNyYyI6ICJkYXRhOmltYWdlL3N2Zyt4bWw7YmFzZTY0LFBITjJaeUI0Yld4dWN6MGlhSFIwY0RvdkwzZDNkeTUzTXk1dmNtY3ZNakF3TUM5emRtY2lJSFpwWlhkQ2IzZzlJakFnTUNBMU1USWdOVEV5SWo0OGNtVmpkQ0JtYVd4c1BTSWpNa1UzUkRNeS1pQjNhV1IwYUQwYU5URXlJaUJvWldsbmFIUTlJalV4TWlJdlBqeDBaWGgwSUhnOUlqSTFOaUlnZVQwaU1qVTJJaUJtYjI1MExYTnBlbVU5SWpnNElpQm1hV3hzUFNJam1tWm1JaUIwWlhoMExXRnVZMmh2Y2owaWJXbGtaR3hsSWo0OEwzUmxlSFErUEM5emRtYytQQzl6ZG1jK0lnPT0iLAogICAgICAic2l6ZXMiOiAiNzJ4NzIiLAogICAgICAidHlwZSI6ICJpbWFnZS9zdmcreG1sIgogICAgfQogIF0KfQ=="> 
+     
+    <!-- Firebase SDKs --> 
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-app-compat.js"></script> 
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-auth-compat.js"></script> 
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore-compat.js"></script> 
+    <script src="https://www.gstatic.com/firebasejs/10.14.1/firebase-messaging-compat.js"></script> 
+     
+    <!-- React + AI/ML (TensorFlow.js for client-side AI) --> 
+    <script crossorigin src="https://unpkg.com/react@18/umd/react.production.min.js"></script> 
+    <script crossorigin src="https://unpkg.com/react-dom@18/umd/react.production.min.js"></script> 
+    <script src="https://unpkg.com/@babel/standalone/babel.min.js"></script> 
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs"></script> 
+     
+    <!-- Google Fonts (Noto Sans Devanagari for Hindi/Marathi, Inter for English) + Font Awesome Icons --> 
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@300;400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet"> 
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"> 
+     
+    <style> 
+        /* CSS Variables for consistent styling */ 
+        :root { 
+            --primary: #2E7D32; /* Green */ 
+            --primary-dark: #1B5E20; 
+            --primary-light: #4CAF50; 
+            --ai-purple: #7C3AED; /* AI Accent */ 
+            --satellite-blue: #0EA5E9; /* Satellite/Sky */ 
+            --soil-brown: #D97706; /* Soil/Earth */ 
+            --bg: #F8F9FA; /* Light background */ 
+            --card-bg: #FFFFFF; /* Card background */ 
+            --text: #212121; /* Dark text */ 
+            --text-light: #6B7280; /* Lighter text */ 
+            --border: #E5E7EB; /* Light border */ 
+            --success: #10B981; /* Success green */ 
+            --error: #EF4444; /* Error red */ 
+            --warning: #F59E0B; /* Warning orange */ 
+            --gradient-ai: linear-gradient(135deg, #7C3AED 0%, #EC4899 100%); /* AI gradient */ 
+            --gradient-satellite: linear-gradient(135deg, #0EA5E9 0%, #3B82F6 100%); /* Satellite gradient */ 
+            --shadow-glow: 0 0 20px rgba(46,125,50,0.3); /* Green glow effect */ 
+        } 
+         
+        /* Base styles */ 
+        * {  
+            margin: 0;  
+            padding: 0;  
+            box-sizing: border-box;  
+            -webkit-tap-highlight-color: transparent; /* Remove tap highlight on mobile */ 
+        } 
+        body {  
+            font-family: 'Noto Sans Devanagari', 'Inter', sans-serif;  
+            background: var(--bg);  
+            color: var(--text);  
+            line-height: 1.6;  
+            overflow-x: hidden; /* Prevent horizontal scroll */ 
+        } 
+         
+        /* Main App Container */ 
+        .app {  
+            max-width: 430px; /* Standard mobile width */ 
+            margin: 0 auto;  
+            background: var(--card-bg);  
+            min-height: 100vh;  
+            box-shadow: 0 0 60px rgba(0,0,0,0.1); /* Subtle shadow for app container */ 
+            position: relative; 
+        } 
+         
+        /* Screen Layout */ 
+        .screen { min-height: 100vh; padding-bottom: 120px; /* Space for bottom nav */ } 
+         
+        /* Header */ 
+        .header {  
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));  
+            color: white;  
+            padding: 28px 24px;  
+            position: sticky;  
+            top: 0;  
+            z-index: 100; /* Ensure header stays on top */ 
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1); 
+        } 
+        .header-title {  
+            font-size: 24px;  
+            font-weight: 800;  
+            display: flex;  
+            align-items: center;  
+            gap: 12px;  
+        } 
+        .header-subtitle { font-size: 15px; opacity: 0.9; margin-top: 4px; } 
+         
+        /* Content Area */ 
+        .content { padding: 28px 24px; } 
+        .card {  
+            background: var(--card-bg);  
+            border-radius: 24px;  
+            padding: 28px;  
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);  
+            margin-bottom: 24px;  
+            border: 1px solid var(--border);  
+            transition: all 0.3s ease; /* Smooth transitions */ 
+        } 
+        .card:hover { transform: translateY(-3px); box-shadow: 0 25px 50px rgba(0,0,0,0.1); } 
+        .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 24px; } 
+         
+        /* Buttons */ 
+        .btn {  
+            padding: 18px 28px;  
+            border: none;  
+            border-radius: 20px;  
+            font-weight: 700;  
+            font-size: 16px;  
+            cursor: pointer;  
+            transition: all 0.3s ease;  
+            font-family: inherit;  
+            display: flex;  
+            align-items: center;  
+            justify-content: center;  
+            gap: 12px; 
+        } 
+        .btn-primary { background: linear-gradient(135deg, var(--primary), var(--primary-light)); color: white; } 
+        .btn-secondary { background: var(--warning); color: white; } 
+        .btn-ai { background: var(--gradient-ai); color: white; } 
+        .btn-satellite { background: var(--gradient-satellite); color: white; } 
+        .btn-outline { background: transparent; color: var(--primary); border: 2px solid var(--primary); } 
+        .btn-text { background: none; color: var(--text); padding: 10px 15px; border-radius: 10px; font-weight: 600; font-size: 15px; } 
+        .btn:disabled { opacity: 0.6; cursor: not-allowed; } 
+         
+        /* Bottom Navigation */ 
+        .nav {  
+            position: fixed;  
+            bottom: 0;  
+            left: 50%;  
+            transform: translateX(-50%);  
+            max-width: 430px;  
+            width: 100%;  
+            background: var(--card-bg);  
+            border-top: 1px solid var(--border);  
+            display: flex;  
+            justify-content: space-around;  
+            padding: 16px 24px 32px; /* Extra padding for iPhone notches */ 
+            z-index: 200;  
+            box-shadow: 0 -8px 40px rgba(0,0,0,0.1); 
+        } 
+        .nav-item {  
+            display: flex;  
+            flex-direction: column;  
+            align-items: center;  
+            gap: 6px;  
+            padding: 12px 8px;  
+            border-radius: 16px;  
+            font-size: 12px;  
+            font-weight: 500;  
+            transition: all 0.3s ease;  
+            cursor: pointer; 
+        } 
+        .nav-item.active {  
+            background: rgba(46,125,50,0.15);  
+            color: var(--primary);  
+            transform: scale(1.05);  
+        } 
+        .nav-icon { font-size: 28px; } 
+         
+        /* Form Elements */ 
+        .form-group { margin-bottom: 24px; } 
+        .form-label { display: block; font-weight: 600; margin-bottom: 12px; font-size: 16px; color: var(--text); } 
+        .form-input, .form-select, .form-textarea {  
+            width: 100%;  
+            padding: 18px 20px;  
+            border: 2px solid var(--border);  
+            border-radius: 16px;  
+            font-size: 18px;  
+            font-family: inherit;  
+            transition: all 0.3s ease;  
+            background: var(--card-bg); 
+        } 
+        .form-input:focus, .form-select:focus, .form-textarea:focus {  
+            outline: none;  
+            border-color: var(--primary);  
+            box-shadow: 0 0 0 4px rgba(46,125,50,0.1);  
+        } 
+         
+        /* Specific Badges/Indicators */ 
+        .live-badge {  
+            background: linear-gradient(135deg, var(--success), #059669);  
+            color: white;  
+            padding: 6px 16px;  
+            border-radius: 25px;  
+            font-size: 13px;  
+            font-weight: 800;  
+            animation: pulse 2s infinite;  
+        } 
+        .ai-badge { background: var(--gradient-ai); color: white; padding: 5px 12px; border-radius: 20px; font-size: 12px; font-weight: 700; } 
+        .price-change-up { color: var(--success); } 
+        .price-change-down { color: var(--error); } 
+         
+        /* Loading Spinner */ 
+        .spinner {  
+            width: 48px;  
+            height: 48px;  
+            border: 4px solid var(--border);  
+            border-top-color: var(--primary);  
+            border-radius: 50%;  
+            animation: spin 1s linear infinite;  
+        } 
+        @keyframes spin { to { transform: rotate(360deg); } } 
+         
+        /* Modal */ 
+        .modal {  
+            position: fixed;  
+            inset: 0;  
+            background: rgba(0,0,0,0.7);  
+            display: flex;  
+            align-items: center;  
+            justify-content: center;  
+            z-index: 999;  
+            padding: 24px;  
+            backdrop-filter: blur(5px); 
+        } 
+        .modal-content {  
+            background: var(--card-bg);  
+            border-radius: 28px;  
+            padding: 36px;  
+            max-width: 420px;  
+            width: 100%;  
+            max-height: 85vh;  
+            overflow-y: auto;  
+            box-shadow: 0 40px 80px rgba(0,0,0,0.3);  
+            animation: modalSlideIn 0.3s ease; 
+        } 
+        @keyframes modalSlideIn {  
+            from { opacity: 0; transform: translateY(30px) scale(0.95); }  
+            to { opacity: 1; transform: translateY(0) scale(1); }  
+        } 
+         
+        /* OTP Inputs */ 
+        .otp-inputs { display: flex; gap: 16px; justify-content: center; margin: 40px 0; } 
+        .otp-input {  
+            width: 64px;  
+            height: 76px;  
+            border: 3px solid var(--border);  
+            border-radius: 20px;  
+            font-size: 32px;  
+            font-weight: 800;  
+            text-align: center;  
+            background: var(--card-bg);  
+            transition: all 0.3s ease;  
+        } 
+        .otp-input:focus {  
+            border-color: var(--ai-purple);  
+            box-shadow: 0 0 0 4px rgba(124,58,237,0.2);  
+            transform: scale(1.05);  
+        } 
+ 
+        /* Camera UI */ 
+        .camera-modal { position: fixed; inset: 0; background: rgba(0,0,0,0.95); z-index: 1000; display: flex; flex-direction: column; justify-content: flex-end; } 
+        #camera-video { width: 100%; max-height: 80vh; object-fit: contain; } 
+        .camera-controls { padding: 20px; background: rgba(0,0,0,0.8); display: flex; justify-content: space-around; align-items: center; } 
+        .capture-btn { width: 80px; height: 80px; border-radius: 50%; background: white; border: 6px solid var(--ai-purple); cursor: pointer; transition: transform 0.2s; } 
+        .capture-btn:active { transform: scale(0.9); } 
+        .camera-action-btn { background: var(--gradient-ai); color: white; padding: 12px 20px; border-radius: 20px; } 
+ 
+        /* Voice Assistant Button */ 
+        .voice-btn {  
+            position: fixed;  
+            bottom: 140px;  
+            right: 24px;  
+            width: 72px;  
+            height: 72px;  
+            border-radius: 50%;  
+            background: var(--gradient-ai);  
+            color: white;  
+            border: none;  
+            font-size: 28px;  
+            box-shadow: 0 0 25px var(--ai-purple);  
+            z-index: 100;  
+            cursor: pointer;  
+            display: flex;  
+            align-items: center;  
+            justify-content: center;  
+            transition: all 0.3s ease; 
+        } 
+        .voice-listening { box-shadow: 0 0 35px var(--ai-purple), 0 0 50px var(--ai-purple); animation: pulse 1.5s infinite; } 
+        @keyframes pulse { 0%, 100% { transform: scale(1); opacity: 1; } 50% { transform: scale(1.1); opacity: 0.8; } } 
+ 
+        /* Custom Cards */ 
+        .labor-card { background: linear-gradient(135deg, #FF6F00, #F57C00); color: white; } 
+        .agri-input-card { background: linear-gradient(135deg, #16A34A, #15803D); color: white; } 
+        .crop-stage-card { background: linear-gradient(135deg, var(--satellite-blue), #3B82F6); color: white; } 
+        .soil-test-card { background: linear-gradient(135deg, var(--soil-brown), #A16207); color: white; } 
+        .news-card { border-left: 4px solid var(--warning); background: rgba(255,193,7,0.1); } 
+        .notification-card { border-left: 4px solid var(--ai-purple); background: rgba(124,58,237,0.05); } 
+ 
+        /* Animations */ 
+        .fade-in { animation: fadeIn 0.4s ease; } 
+        @keyframes fadeIn { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } } 
+ 
+        @media (max-width: 480px) { 
+            .app { box-shadow: none; } 
+            .nav { padding-bottom: 10px; } /* Adjust for smaller screens */ 
+        } 
+    </style> 
+</head> 
+<body> 
+    <div id="root"></div> 
+ 
+    <script type="text/babel"> 
+        const { useState, useEffect, useRef, useCallback } = React; 
+ 
+        // 🔥 **YOUR FIREBASE CONFIG** - IMPORTANT: Replace with your actual Firebase project credentials 
+        // Go to Firebase Console -> Project settings -> General -> Your apps -> Web app -> Config 
+        const firebaseConfig = { 
+            apiKey: "YOUR_API_KEY",  
+            authDomain: "smart-kisan-ultimate.firebaseapp.com", 
+            projectId: "smart-kisan-ultimate", 
+            storageBucket: "smart-kisan-ultimate.appspot.com", 
+            messagingSenderId: "YOUR_MESSAGING_SENDER_ID", 
+            appId: "YOUR_APP_ID" 
+        }; 
+ 
+        // Initialize Firebase (Conditional initialization to allow guest mode without full setup) 
+        let firebaseApp, auth, db, messaging; 
+        try { 
+            firebaseApp = firebase.initializeApp(firebaseConfig); 
+            auth = firebase.auth(); 
+            db = firebase.firestore(); 
+            messaging = firebase.messaging(); // For Push Notifications 
+            console.log("Firebase initialized successfully."); 
+        } catch (error) { 
+            console.error("Firebase initialization failed:", error); 
+            console.warn("App will run in offline/guest mode only. Please check your firebaseConfig."); 
+            // Set dummy Firebase objects to prevent crashes if not initialized 
+            auth = {  
+                onAuthStateChanged: (cb) => { cb(null); return () => {}; },  
+                signOut: () => { console.log("Guest mode: Sign out not applicable."); return Promise.resolve(); }, 
+                signInWithPhoneNumber: () => Promise.reject(new Error("Firebase not initialized.")) 
+            }; 
+            db = {  
+                collection: () => ({  
+                    doc: () => ({  
+                        get: () => Promise.resolve({ exists: false, data: () => ({}) }),  
+                        update: () => Promise.resolve(),  
+                        set: () => Promise.resolve()  
+                    }), 
+                    get: () => Promise.resolve({ docs: [], forEach: () => {} }) // For mock collections 
+                })  
+            }; 
+            messaging = {  
+                getToken: () => Promise.resolve("dummy_token"),  
+                onMessage: () => () => {},  
+                requestPermission: () => Promise.resolve("denied")  
+            }; 
+        } 
+ 
+ 
+        // ==================== ULTIMATE APP DATA (Mocks for demonstration) ==================== 
+        const LANGUAGES = [ 
+            { code: 'hi', name: 'हिंदी', flag: '🇮🇳' }, 
+            { code: 'mr', name: 'मराठी', flag: '🇮🇳' }, 
+            { code: 'en', name: 'English', flag: '🇬🇧' } 
+        ]; 
+ 
+        const USER_ROLES = [ 
+            { id: 'farmer', icon: '👨‍🌾', name: 'किसान', nameEn: 'Farmer', desc: 'अपनी फसल, मंडी भाव, सरकारी योजनाओं को ट्रैक करें' }, 
+            { id: 'labor', icon: '👷', name: 'मजदूर', nameEn: 'Laborer', desc: 'खेत में काम पाएं और अपनी स्किल्स लिस्ट करें' }, 
+            { id: 'buyer', icon: '🧑‍💼', name: 'खरीददार', nameEn: 'Buyer', desc: 'किसानों से सीधे कृषि उत्पाद खरीदें' }, 
+            { id: 'provider', icon: '🚜', name: 'सेवा प्रदाता', nameEn: 'Service Provider', desc: 'अपने कृषि उपकरण और सेवाएं किराए पर दें' } 
+        ]; 
+ 
+        const MANDI_PRICES_MOCK = [ 
+            { id: 'wheat', emoji: '🌾', name: 'गेहूं', price: 2480, msp: 2425, change: '+2.3%', trend: 'up', location: 'दिल्ली', lastUpdated: '5 min ago' }, 
+            { id: 'onion', emoji: '🧅', name: 'प्याज', price: 1750, msp: null, change: '-4.8%', trend: 'down', location: 'नासिक', lastUpdated: '10 min ago' }, 
+            { id: 'potato', emoji: '🥔', name: 'आलू', price: 1250, msp: null, change: '+3.1%', trend: 'up', location: 'आगरा', lastUpdated: '15 min ago' }, 
+            { id: 'soybean', emoji: '🫛', name: 'सोयाबीन', price: 4920, msp: 4840, change: '+8.2%', trend: 'up', location: 'इंदौर', lastUpdated: '20 min ago' } 
+        ]; 
+ 
+        const CROPS_USER_MOCK = [ 
+            { id: 'wheat_field1', emoji: '🌾', name: 'गेहूं (खेत 1)', stage: 'बुवाई', health: 92, expectedYield: '50 qtl/acre' }, 
+            { id: 'soybean_field2', emoji: '🫛', name: 'सोयाबीन (खेत 2)', stage: 'फूल', health: 78, expectedYield: '25 qtl/acre' } 
+        ]; 
+ 
+        const SOIL_NPK_STANDARD = { N: 280, P: 120, K: 180 }; // Ideal mg/kg 
+        const WEATHER_EMOJIS = { '01d': '☀️', '02d': '⛅', '03d': '☁️', '04d': ' overcast', '09d': '🌧️', '10d': '🌦️', '11d': '⛈️', '13d': '❄️', '50d': '🌫️', '01n': '🌙', '02n': '☁️' }; // Added night icons 
+ 
+        const LABOR_SKILLS = [ 
+            { id: 'planting', name: 'बुवाई', icon: '🌱' }, 
+            { id: 'harvesting', name: 'कटाई', icon: '🌾' }, 
+            { id: 'weeding', name: 'निराई', icon: '🌿' }, 
+            { id: 'tractor', name: 'ट्रैक्टर चलाना', icon: '🚜' }, 
+            { id: 'dripping', name: 'ड्रिप इंस्टॉलेशन', icon: '💧' } 
+        ]; 
+ 
+        const AGRI_PRODUCTS_MOCK = [ 
+            { id: 'seed_wheat', name: 'गेहूं के बीज', category: 'बीज', price: 1500, unit: 'क्विंटल', img: 'https://via.placeholder.com/60/FFD700/000000?text=S' }, 
+            { id: 'fertilizer_urea', name: 'यूरिया खाद', category: 'खाद', price: 300, unit: 'बैग', img: 'https://via.placeholder.com/60/ADD8E6/000000?text=U' }, 
+            { id: 'pesticide_neem', name: 'नीम तेल (कीटनाशक)', category: 'कीटनाशक', price: 800, unit: 'लीटर', img: 'https://via.placeholder.com/60/90EE90/000000?text=N' }, 
+            { id: 'drip_kit', name: 'ड्रिप सिंचाई किट', category: 'सिंचाई', price: 12000, unit: 'किट', img: 'https://via.placeholder.com/60/87CEEB/000000?text=D' } 
+        ]; 
+ 
+        const GOVERNMENT_SCHEMES_MOCK = [ 
+            { id: 'pmkisan', icon: '💰', name: 'PM-KISAN', full: 'प्रधानमंत्री किसान सम्मान निधि', amount: '₹6000/वर्ष (3 × ₹2000)', desc: 'सभी भूमिधारक किसानों को DBT', helpline: '155261', website: 'https://pmkisan.gov.in/' }, 
+            { id: 'pmfby', icon: '🛡️', name: 'PMFBY', full: 'प्रधानमंत्री फसल बीमा योजना', amount: 'खरीफ 2%, रबी 1.5%', desc: 'फसल नुकसान पर बीमा', helpline: '1800-180-1551', website: 'https://pmfby.gov.in/' } 
+        ]; 
+ 
+        // New: Community Forum Mock Data 
+        const COMMUNITY_POSTS_MOCK = [ 
+            { id: 'post1', author: 'रामलाल यादव', crop: 'गेहूं', question: 'गेहूं में पीला रस्ट का समाधान?', timestamp: '5 घंटे पहले', replies: 3 }, 
+            { id: 'post2', author: 'सीता देवी', crop: 'टमाटर', question: 'टमाटर के पौधों पर कीड़े लग गए हैं, क्या करें?', timestamp: '1 दिन पहले', replies: 7 } 
+        ]; 
+ 
+ 
+        // ==================== AI CROP DOCTOR (TensorFlow.js Mock) ==================== 
+        // In a real app, you would load a pre-trained model here. 
+        // For this live demo, we'll use a simple mock function. 
+        let cropModel = null; 
+        const loadCropModel = async () => { 
+            console.log("Mock AI Crop Model Loaded (for demonstration)."); 
+            // Example of how a real model might be loaded: 
+            // try { 
+            //     cropModel = await tf.loadGraphModel('YOUR_CUSTOM_TFJS_MODEL_URL/model.json'); 
+            //     console.log('AI Crop Model Loaded Successfully'); 
+            // } catch (e) { 
+            //     console.error('Failed to load TFJS model:', e); 
+            //     cropModel = 'MOCK_MODEL_FAILED'; // Indicate mock use 
+            // } 
+            cropModel = 'MOCK_MODEL_LOADED'; // Simulate success 
+        }; 
+ 
+        const detectCropDisease = async (imageData) => { 
+            if (cropModel !== 'MOCK_MODEL_LOADED') { 
+                console.warn('AI Model not loaded, using mock detection.'); 
+            } 
+             
+            // Mock detection results (for demonstration) 
+            const mockDiseases = [ 
+                { disease: 'स्वस्थ फसल', confidence: 98, solution: 'आपकी फसल स्वस्थ दिख रही है!', icon: '✅' }, 
+                { disease: 'पत्ती का रस्ट (गेहूं)', confidence: 75, solution: 'Mancozeb या Propiconazole स्प्रे करें। नजदीकी कृषि विशेषज्ञ से सलाह लें।', icon: '🍂' }, 
+                { disease: 'जीवाणु झुलसा (धान)', confidence: 60, solution: 'Copper Oxychloride आधारित कीटनाशक का प्रयोग करें।', icon: '🦠' }, 
+                { disease: 'पोषक तत्व की कमी (पोटाश)', confidence: 80, solution: 'पोटाश युक्त खाद डालें। मिट्टी जांच रिपोर्ट देखें।', icon: '⬇️' } 
+            ]; 
+            // Simulate AI analysis time 
+            await new Promise(resolve => setTimeout(resolve, 2000)); 
+            return mockDiseases[Math.floor(Math.random() * mockDiseases.length)]; 
+        }; 
+ 
+        // ==================== VOICE ASSISTANT (Web Speech API) ==================== 
+        const SpeechRecognition = window.SpeechRecognition || window.webkitSpeechRecognition; 
+        const recognition = SpeechRecognition ? new SpeechRecognition() : null; 
+        if (recognition) { 
+            recognition.continuous = false; 
+            recognition.interimResults = false; 
+            recognition.lang = 'hi-IN'; // Set Hindi language for recognition 
+        } 
+ 
+        // ==================== MAIN ULTIMATE APP COMPONENT ==================== 
+        function UltimateApp() { 
+            // State Management 
+            const [screen, setScreen] = useState('splash'); // Current active screen 
+            const [lang, setLang] = useState('hi'); // App language 
+            const [user, setUser] = useState(null); // Firebase authenticated user (null for guest) 
+            const [activeNav, setActiveNav] = useState('home'); // Active bottom navigation tab 
+            const [phone, setPhone] = useState(''); // Phone number for OTP 
+            const [otp, setOtp] = useState(['','','','','','']); // OTP input 
+            const [role, setRole] = useState(''); // User's selected role 
+            const [loading, setLoading] = useState(false); // Global loading indicator 
+            const [confirmationResult, setConfirmationResult] = useState(null); // Firebase OTP result 
+ 
+            // UI-specific states 
+            const [weather, setWeather] = useState(null); // Live weather data 
+            const [mandiPrices, setMandiPrices] = useState(MANDI_PRICES_MOCK); // Live Mandi prices 
+            const [cropsUser, setCropsUser] = useState(CROPS_USER_MOCK); // User's crops 
+            const [soilTest, setSoilTest] = useState({ N: 250, P: 110, K: 160 }); // Mock soil NPK data 
+            const [news, setNews] = useState([]); // Agri news feed 
+            const [communityPosts, setCommunityPosts] = useState(COMMUNITY_POSTS_MOCK); // Community forum posts 
+            const [voiceActive, setVoiceActive] = useState(false); // Voice assistant active state 
+            const [cameraActive, setCameraActive] = useState(false); // Camera modal active 
+            const [diseaseResult, setDiseaseResult] = useState(null); // AI disease detection result 
+            const [showModal, setShowModal] = useState(false); // Global modal state 
+            const [modalContent, setModalContent] = useState(null); // Content for global modal 
+ 
+            // Refs for OTP inputs and camera video 
+            const otpRefs = useRef([]); 
+            const videoRef = useRef(); 
+            const canvasRef = useRef(); 
+ 
+            // ==================== INITIALIZATION & DATA LOADING ==================== 
+            useEffect(() => {  
+                loadCropModel(); // Load AI model on startup 
+                fetchNews(); // Load initial news 
+            }, []); 
+ 
+            // Firebase Authentication State Listener (handles skip login) 
+            useEffect(() => { 
+                // If Firebase wasn't initialized, operate in guest mode directly 
+                if (!firebaseApp) { 
+                    setUser({ uid: 'guest_' + Math.random().toString(36).substring(2, 10), isGuest: true, name: 'गेस्ट', village: 'अज्ञात', district: 'अज्ञात', role: 'guest' }); 
+                    setScreen('home'); 
+                    return; 
+                } 
+ 
+                const unsubscribe = auth.onAuthStateChanged(async (currentUser) => { 
+                    if (currentUser) { 
+                        // Check if it's an existing user or a new one 
+                        const userDoc = await db.collection('users').doc(currentUser.uid).get(); 
+                        if (userDoc.exists) { 
+                            setUser({ uid: currentUser.uid, ...userDoc.data(), isGuest: false }); 
+                            setRole(userDoc.data().role); 
+                            setScreen('home'); // Go to home if already logged in 
+                        } else { 
+                            // New user: authenticated but no profile yet 
+                            setUser({ uid: currentUser.uid, phone: currentUser.phoneNumber, isGuest: false }); 
+                            setScreen('role'); // Force role selection to create profile 
+                        } 
+                    } else { 
+                        // Not logged in. If not already in guest mode, show language screen. 
+                        if (!user && screen !== 'splash' && screen !== 'language') { 
+                             setScreen('language'); 
+                        } 
+                    } 
+                }); 
+                return unsubscribe; // Cleanup listener on unmount 
+            }, [screen, user]); // Re-run if screen or user state changes 
+ 
+ 
+            // Fetch News (Mock for now, can be Firebase/API later) 
+            const fetchNews = () => { 
+                setNews([ 
+                    { id: 1, title: 'गेहूं MSP ₹2425 घोषित (2025-26)', time: '2 घंटे पहले', type: 'msp' }, 
+                    { id: 2, title: 'मानसून अपडेट: उत्तर भारत में अच्छी बारिश', time: '5 घंटे पहले', type: 'weather' }, 
+                    { id: 3, title: 'PM-KISAN की 17वीं किस्त जारी - अभी चेक करें!', time: '1 दिन पहले', type: 'scheme' }, 
+                    { id: 4, title: 'AI फसल डॉक्टर से करें कीटों की पहचान!', time: '1 दिन पहले', type: 'ai' } 
+                ]); 
+            }; 
+ 
+            // ==================== LIVE WEATHER & SATELLITE (OpenWeatherMap API) ==================== 
+            const fetchAdvancedWeather = useCallback(async (lat = 28.7041, lon = 77.1025) => { // Default to Delhi 
+                try { 
+                    const apiKey = 'YOUR_OPENWEATHERMAP_API_KEY'; // ⚠️ Replace with your actual OpenWeatherMap API Key 
+                    if (!apiKey || apiKey === "YOUR_OPENWEATHERMAP_API_KEY") { 
+                        console.warn("OpenWeatherMap API Key नहीं मिली! मौसम डेटा नकली होगा।"); 
+                        setWeather({ temp: 32, feelsLike: 35, condition: 'धूप', icon: '☀️', humidity: 70, windSpeed: 5, rain: 0, city: 'दिल्ली', satellite: 'https://via.placeholder.com/400x200?text=Satellite+View' }); 
+                        return; 
+                    } 
+                     
+                    const res = await fetch( 
+                        `https://api.openweathermap.org/data/2.5/weather?lat=${lat}&lon=${lon}&appid=${apiKey}&units=metric&lang=hi` 
+                    ); 
+                    const data = await res.json(); 
+                     
+                    setWeather({ 
+                        temp: Math.round(data.main.temp), 
+                        feelsLike: Math.round(data.main.feels_like), 
+                        condition: data.weather[0].description, 
+                        icon: WEATHER_EMOJIS[data.weather[0].icon] || '☁️', 
+                        humidity: data.main.humidity, 
+                        windSpeed: data.wind.speed, 
+                        rain: data.rain?.['1h'] || 0, // Rain in last 1 hour 
+                        city: data.name, 
+                        // Google Static Maps API for satellite imagery (replace YOUR_GOOGLE_MAPS_API_KEY) 
+                        satellite: `https://maps.googleapis.com/maps/api/staticmap?center=${lat},${lon}&zoom=15&size=400x200&maptype=satellite&key=YOUR_GOOGLE_MAPS_API_KEY` 
+                    }); 
+                } catch (error) { 
+                    console.error('मौसम डेटा प्राप्त करने में त्रुटि:', error); 
+                    alert('मौसम डेटा लोड नहीं हो सका। कृपया अपनी API कुंजी जांचें।'); 
+                    // Fallback to mock data on error 
+                    setWeather({ temp: 32, feelsLike: 35, condition: 'धूप', icon: '☀️', humidity: 70, windSpeed: 5, rain: 0, city: 'दिल्ली', satellite: 'https://via.placeholder.com/400x200?text=Satellite+View' }); 
+                } 
+            }, []); 
+ 
+            // Auto-fetch weather periodically using Geo-location 
+            useEffect(() => { 
+                const getLocationAndFetchWeather = () => { 
+                    if (navigator.geolocation) { 
+                        navigator.geolocation.getCurrentPosition( 
+                            (pos) => fetchAdvancedWeather(pos.coords.latitude, pos.coords.longitude), 
+                            (error) => { 
+                                console.warn("भू-स्थान प्राप्त करने में त्रुटि:", error); 
+                                fetchAdvancedWeather(); // Default to Delhi if permission denied 
+                            }, 
+                            { enableHighAccuracy: true, timeout: 10000, maximumAge: 15 * 60 * 1000 } 
+                        ); 
+                    } else { 
+                        console.warn("भू-स्थान इस ब्राउज़र द्वारा समर्थित नहीं है।"); 
+                        fetchAdvancedWeather(); // Default to Delhi if not supported 
+                    } 
+                }; 
+ 
+                // Only fetch weather if not on splash screen to avoid race conditions 
+                if (screen !== 'splash') { 
+                    getLocationAndFetchWeather(); // Initial fetch 
+                    const intervalId = setInterval(getLocationAndFetchWeather, 15 * 60 * 1000); // Fetch every 15 minutes 
+                    return () => clearInterval(intervalId); // Cleanup interval 
+                } 
+            }, [fetchAdvancedWeather, screen]); 
+ 
+            // ==================== FIREBASE OTP AUTHENTICATION ==================== 
+            const sendOTP = async () => { 
+                if (!firebaseApp || !auth || !db) { // Check if Firebase is initialized 
+                    alert("Firebase इनिशियलाइज़ नहीं है। OTP काम नहीं करेगा। गेस्ट के रूप में आगे बढ़ें या अपनी Firebase कॉन्फ़िग जांचें।"); 
+                    return; 
+                } 
+                if (phone.length !== 10) { 
+                    alert('कृपया 10 अंकों का मोबाइल नंबर दर्ज करें।'); 
+                    return; 
+                } 
+                setLoading(true); 
+                try { 
+                    // reCAPTCHA v2 (Invisible) setup - 'recaptcha-container' must be an element in your HTML 
+                    // This div will be automatically created by Firebase SDK if it doesn't exist 
+                    window.recaptchaVerifier = new firebase.auth.RecaptchaVerifier('recaptcha-container', { 
+                        'size': 'invisible',  
+                        'callback': (response) => { console.log('reCAPTCHA solved.'); }, 
+                        'expired-callback': () => { console.warn('reCAPTCHA expired. Resetting.'); window.recaptchaVerifier.render().then(function(widgetId) { grecaptcha.reset(widgetId); }); } 
+                    }); 
+                     
+                    const appVerifier = window.recaptchaVerifier; 
+                    const confirmation = await auth.signInWithPhoneNumber('+91' + phone, appVerifier); 
+                     
+                    setConfirmationResult(confirmation);  
+                    setScreen('otp');  
+                } catch (error) { 
+                    console.error('OTP भेजने में त्रुटि:', error); 
+                    alert('OTP भेजने में त्रुटि: ' + error.message); 
+                    if (window.recaptchaVerifier) { window.recaptchaVerifier.render().then(function(widgetId) { grecaptcha.reset(widgetId); }); } 
+                } 
+                setLoading(false); 
+            }; 
+ 
+            const verifyOTP = async () => { 
+                if (!firebaseApp || !auth || !db) { // Check if Firebase is initialized 
+                    alert("Firebase इनिशियलाइज़ नहीं है। OTP काम नहीं करेगा। गेस्ट के रूप में आगे बढ़ें या अपनी Firebase कॉन्फ़िग जांचें।"); 
+                    return; 
+                } 
+                const otpCode = otp.join(''); 
+                if (otpCode.length !== 6) { 
+                    alert('कृपया 6 अंकों का OTP दर्ज करें।'); 
+                    return; 
+                } 
+                setLoading(true); 
+                try { 
+                    if (!confirmationResult) { 
+                        alert('OTP भेजने की प्रक्रिया अधूरी है। कृपया पुनः प्रयास करें।'); 
+                        setScreen('login'); 
+                        return; 
+                    } 
+ 
+                    await confirmationResult.confirm(otpCode); 
+                    const currentUser = auth.currentUser; 
+                     
+                    if (currentUser) { 
+                        const userDoc = await db.collection('users').doc(currentUser.uid).get(); 
+                        if (!userDoc.exists) { 
+                            await db.collection('users').doc(currentUser.uid).set({ 
+                                phone: currentUser.phoneNumber, 
+                                createdAt: firebase.firestore.FieldValue.serverTimestamp(), 
+                                role: null // Role will be set during profile setup 
+                            }); 
+                            setUser({ uid: currentUser.uid, phone: currentUser.phoneNumber, isGuest: false }); 
+                            setScreen('role'); 
+                        } else { 
+                            setUser({ uid: currentUser.uid, ...userDoc.data(), isGuest: false }); 
+                            setRole(userDoc.data().role); 
+                            setScreen('home'); 
+                        } 
+                    } 
+                } catch (error) { 
+                    console.error('OTP सत्यापन में त्रुटि:', error); 
+                    alert('OTP सत्यापन में त्रुटि: ' + error.message); 
+                } 
+                setLoading(false); 
+            }; 
+ 
+            // Option to continue as Guest (no login) 
+            const continueAsGuest = () => { 
+                // Set a temporary UID and mark as guest 
+                setUser({ uid: 'guest_' + Math.random().toString(36).substring(2, 10), isGuest: true, name: 'गेस्ट', village: 'अज्ञात', district: 'अज्ञात', role: 'guest' }); 
+                setScreen('home'); 
+            }; 
+ 
+            // ==================== PROFILE SETUP & SAVE ==================== 
+            const saveProfile = async (profileData) => { 
+                setLoading(true); 
+                try { 
+                    // If the user is a guest, just update local state, don't write to DB 
+                    if (user?.isGuest) {  
+                        setUser(prev => ({...prev, ...profileData, role }));  
+                        setScreen('home'); 
+                        return; 
+                    } 
+ 
+                    // For authenticated users, save to Firestore 
+                    if (!firebaseApp || !db) { 
+                        alert("Firebase इनिशियलाइज़ नहीं है। प्रोफाइल सेव नहीं होगी।"); 
+                        return; 
+                    } 
+                    const currentUser = auth.currentUser; 
+                    if (!currentUser) { 
+                        alert('लॉगिन नहीं है। कृपया पुनः लॉगिन करें।'); 
+                        setScreen('login'); 
+                        return; 
+                    } 
+ 
+                    await db.collection('users').doc(currentUser.uid).update({ 
+                        ...profileData, 
+                        role,  
+                        updatedAt: firebase.firestore.FieldValue.serverTimestamp() 
+                    }); 
+                     
+                    setUser(prev => ({ ...prev, ...profileData, role, isGuest: false })); 
+                    setScreen('home'); 
+                } catch (error) { 
+                    console.error('प्रोफाइल सेव करने में त्रुटि:', error); 
+                    alert('प्रोफाइल सेव करने में त्रुटि: ' + error.message); 
+                } 
+                setLoading(false); 
+            }; 
+ 
+            // ==================== AI CROP DOCTOR CAMERA FUNCTIONALITY ==================== 
+            const startCamera = async () => { 
+                setCameraActive(true); 
+                setDiseaseResult(null); // Clear previous result 
+                try { 
+                    const stream = await navigator.mediaDevices.getUserMedia({ video: { facingMode: 'environment' } }); 
+                    videoRef.current.srcObject = stream; 
+                    videoRef.current.play(); 
+                } catch (err) { 
+                    console.error('कैमरा एक्सेस denied:', err); 
+                    alert('कैमरा एक्सेस refused! कृपया कैमरा की अनुमति दें।'); 
+                    setCameraActive(false); 
+                } 
+            }; 
+ 
+            const stopCamera = () => { 
+                if (videoRef.current && videoRef.current.srcObject) { 
+                    videoRef.current.srcObject.getTracks().forEach(track => track.stop()); 
+                } 
+                setCameraActive(false); 
+                setDiseaseResult(null); // Clear result on closing camera 
+            }; 
+ 
+            const captureAndAnalyzeDisease = async () => { 
+                if (!videoRef.current || !canvasRef.current) return; 
+ 
+                const video = videoRef.current; 
+                const canvas = canvasRef.current; 
+                 
+                canvas.width = video.videoWidth; 
+                canvas.height = video.videoHeight; 
+                canvas.getContext('2d').drawImage(video, 0, 0, canvas.width, canvas.height); 
+                 
+                const imageData = canvas.getContext('2d').getImageData(0, 0, canvas.width, canvas.height); 
+                 
+                setLoading(true); // Show loading during AI analysis 
+                const result = await detectCropDisease(imageData); // Call AI detection 
+                setDiseaseResult(result); 
+                setLoading(false); // Hide loading 
+            }; 
+ 
+            // ==================== VOICE ASSISTANT FUNCTIONALITY ==================== 
+            const startVoice = () => { 
+                if (!recognition) { 
+                    alert('वॉइस रिकॉग्निशन इस ब्राउज़र में समर्थित नहीं है।'); 
+                    return; 
+                } 
+                setVoiceActive(true); 
+                recognition.start(); 
+                 
+                recognition.onresult = (event) => { 
+                    const command = event.results[0][0].transcript.toLowerCase(); 
+                    console.log('Voice Command Heard:', command); 
+                     
+                    // Voice commands logic 
+                    if (command.includes('मौसम')) { fetchAdvancedWeather(); alert('मौसम डेटा अपडेट हो रहा है!'); } 
+                    else if (command.includes('फसल')) { setActiveNav('crops'); alert('आपकी फसलों का डैशबोर्ड खुला है।'); } 
+                    else if (command.includes('कीमत') || command.includes('भाव')) { setActiveNav('market'); alert('मंडी भाव दिखाए जा रहे हैं.'); } 
+                    else if (command.includes('मजदूर') || command.includes('लेबर')) { setActiveNav('labor'); alert('मजदूर बाजार खोला जा रहा है.'); } 
+                    else if (command.includes('उत्पाद') || command.includes('बीज') || command.includes('खाद')) { setActiveNav('inputs'); alert('कृषि उत्पाद बाजार खोला जा रहा है।'); } 
+                    else if (command.includes('डॉक्टर') || command.includes('बीमारी')) { startCamera(); alert('AI फसल डॉक्टर शुरू हो रहा है।'); } 
+                    else if (command.includes('नमस्ते') || command.includes('हैलो')) { alert('नमस्ते किसान! मैं Smart Kisan हूँ, आपकी क्या मदद करूँ?'); } 
+                    else { alert(`मैंने सुना: "${command}"। मुझे समझ नहीं आया।`); } // Default response 
+                     
+                    setVoiceActive(false); // Deactivate after command 
+                }; 
+                 
+                recognition.onerror = (event) => { 
+                    console.error('वॉइस रिकॉग्निशन त्रुटि:', event.error); 
+                    alert('वॉइस कमांड में त्रुटि हुई। कृपया पुनः प्रयास करें।'); 
+                    setVoiceActive(false); 
+                }; 
+ 
+                // Stop recognition after a short period if no speech is detected (optional) 
+                setTimeout(() => { if (voiceActive) recognition.stop(); setVoiceActive(false); }, 8000);  
+            }; 
+ 
+            // ==================== CROP STAGE & SOIL TEST MOCKS ==================== 
+            const updateCropStage = (cropId) => { 
+                setCropsUser(prev => prev.map(crop =>  
+                    crop.id === cropId  
+                        ? { ...crop, stage: ['बुवाई', 'वनस्पति', 'फूल', 'फल', 'कटाई'][Math.floor(Math.random() * 5)], health: Math.floor(70 + Math.random() * 30) } 
+                        : crop 
+                )); 
+                alert('फसल स्टेज अपडेट किया गया!'); 
+            }; 
+ 
+            const performSoilTest = () => { 
+                // Simulate fetching live soil data or analyzing a photo 
+                setLoading(true); 
+                setTimeout(() => { 
+                    setSoilTest({ N: Math.floor(200 + Math.random() * 100), P: Math.floor(80 + Math.random() * 80), K: Math.floor(100 + Math.random() * 150) }); 
+                    setLoading(false); 
+                    alert('मिट्टी जांच रिपोर्ट अपडेट की गई!'); 
+                }, 2000); 
+            }; 
+ 
+            // ==================== SCREEN COMPONENTS (UI Logic) ==================== 
+ 
+            // Splash Screen 
+            const SplashScreen = () => ( 
+                <div className="screen fade-in" style={{display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', background: 'linear-gradient(135deg, var(--primary), var(--primary-light))', color: 'white', textAlign: 'center', minHeight: '100vh'}}> 
+                    <div style={{fontSize: '96px', marginBottom: '24px'}}>🌾</div> 
+                    <div style={{fontSize: '36px', fontWeight: '800', marginBottom: '12px'}}>Smart Kisan</div> 
+                    <div style={{fontSize: '18px', opacity: 0.95, marginBottom: '48px'}}>LIVE डिजिटल कृषि सुपर ऐप</div> 
+                    <div className="spinner" style={{borderTopColor: 'white'}}></div> 
+                    <div style={{fontSize: '16px', opacity: 0.9, marginTop: '20px'}}>लोड हो रहा है...</div> 
+                </div> 
+            ); 
+ 
+            // Language Selection Screen 
+            const LanguageScreen = () => ( 
+                <div className="screen fade-in" style={{display: 'flex', flexDirection: 'column', alignItems: 'center', justifyContent: 'center', background: 'linear-gradient(135deg, var(--primary), var(--primary-light))', color: 'white', padding: '60px 24px', textAlign: 'center'}}> 
+                    <div style={{fontSize: '80px', marginBottom: '32px'}}>🌾</div> 
+                    <div style={{fontSize: '32px', fontWeight: '800', marginBottom: '16px'}}>Smart Kisan</div> 
+                    <div style={{fontSize: '18px', opacity: 0.9, marginBottom: '48px'}}>संपूर्ण LIVE कृषि समाधान</div> 
+                     
+                    <div style={{width: '100%', maxWidth: '380px'}}> 
+                        <div style={{fontSize: '20px', fontWeight: '600', marginBottom: '28px'}}>भाषा चुनें</div> 
+                        <div style={{display: 'grid', gap: '16px', marginBottom: '36px'}}> 
+                            {LANGUAGES.map(l => ( 
+                                <button key={l.code} className={`btn language-btn ${lang === l.code ? 'selected' : ''}`} onClick={() => setLang(l.code)} style={{width: '100%'}}> 
+                                    <span style={{fontSize: '28px'}}>{l.flag}</span> 
+                                    <span style={{flex: 1, textAlign: 'left'}}>{l.name}</span> 
+                                    {lang === l.code && <span style={{color: 'var(--primary)', fontSize: '24px'}}>✓</span>} 
+                                </button> 
+                            ))} 
+                        </div> 
+                        <button className="btn btn-primary" onClick={() => setScreen('login')} style={{fontSize: '18px', padding: '20px 30px'}}> 
+                            🚀 आगे बढ़ें 
+                        </button> 
+                    </div> 
+                </div> 
+            ); 
+ 
+            // Phone Number Input Screen 
+            const LoginScreen = () => ( 
+                <div className="screen fade-in"> 
+                    <div className="header"> 
+                        <div className="header-title">🔐 लॉगिन करें</div> 
+                        <div className="header-subtitle">मोबाइल नंबर से OTP द्वारा तुरंत लॉगिन</div> 
+                    </div> 
+                    <div className="content"> 
+                        <div className="card"> 
+                            <div className="form-group"> 
+                                <label className="form-label" htmlFor="phone-input">📱 मोबाइल नंबर (+91)</label> 
+                                <div style={{display: 'flex', gap: '12px'}}> 
+                                    <div style={{width: '90px', padding: '18px 16px', border: '2px solid var(--border)', borderRadius: '16px', fontSize: '18px', fontWeight: '700', textAlign: 'center', background: 'var(--bg)'}}>+91</div> 
+                                    <input type="tel" id="phone-input" className="form-input" placeholder="70XXXXXXXX" value={phone} onChange={(e) => setPhone(e.target.value.replace(/\D/g, '').slice(0,10))} /> 
+                                </div> 
+                            </div> 
+                            <button className="btn btn-primary" onClick={sendOTP} disabled={phone.length !== 10 || loading}> 
+                                {loading ? <><span className="spinner" style={{width: '20px', height: '20px', borderWidth: '2px', marginRight: '12px'}}></span>OTP भेज रहे हैं...</> : '📤 OTP भेजें'} 
+                            </button> 
+                            <button className="btn btn-text" onClick={continueAsGuest} style={{marginTop: '15px'}}> 
+                                बिना लॉगिन आगे बढ़ें (गेस्ट) 
+                            </button> 
+                            {/* Invisible reCAPTCHA container - Firebase needs this. It will be hidden by default */} 
+                            <div id="recaptcha-container"></div>  
+                        </div> 
+                        <div style={{textAlign: 'center', fontSize: '14px', color: 'var(--text-light)', marginTop: '16px'}}> 
+                            सुरक्षित OTP प्रमाणीकरण | कोई पासवर्ड नहीं 
+                        </div> 
+                    </div> 
+                </div> 
+            ); 
+ 
+            // OTP Verification Screen 
+            const OTPScreen = () => { 
+                const handleOTPChange = (index, value) => { 
+                    if (!/^\d*$/.test(value)) return; 
+                    const newOtp = [...otp]; 
+                    newOtp[index] = value.slice(-1); // Only allow one digit 
+                    setOtp(newOtp); 
+                    // Auto-focus next input 
+                    if (value && index < 5) otpRefs.current[index + 1]?.focus(); 
+                }; 
+ 
+                const handleKeyDown = (index, e) => { 
+                    if (e.key === 'Backspace' && !otp[index] && index > 0) otpRefs.current[index - 1]?.focus(); 
+                }; 
+ 
+                const resendOtp = () => { 
+                    // Implement resend logic by calling sendOTP again 
+                    sendOTP(); 
+                }; 
+ 
+                return ( 
+                    <div className="screen fade-in"> 
+                        <div className="header"> 
+                            <div className="header-title">📱 OTP सत्यापन</div> 
+                            <div className="header-subtitle">+91 {phone.slice(0,4)}****{phone.slice(8,10)} पर भेजा गया</div> 
+                        </div> 
+                        <div className="content"> 
+                            <div className="card" style={{textAlign: 'center'}}> 
+                                <div style={{fontSize: '64px', marginBottom: '24px'}}>📨</div> 
+                                <div style={{fontSize: '18px', marginBottom: '32px', color: 'var(--text-light)'}}> 
+                                    आपके मोबाइल पर आए 6 अंकों का OTP दर्ज करें 
+                                </div> 
+                                <div className="otp-inputs"> 
+                                    {otp.map((digit, idx) => ( 
+                                        <input key={idx} ref={el => otpRefs.current[idx] = el} 
+                                            type="tel" className="otp-input" value={digit} 
+                                            onChange={(e) => handleOTPChange(idx, e.target.value)} 
+                                            onKeyDown={(e) => handleKeyDown(idx, e)} maxLength="1" 
+                                            aria-label={`OTP अंक ${idx + 1}`} 
+                                        /> 
+                                    ))} 
+                                </div> 
+                                <button className="btn btn-primary" onClick={verifyOTP} disabled={otp.some(d => !d) || loading}> 
+                                    {loading ? <><span className="spinner" style={{width: '20px', height: '20px', borderWidth: '2px', marginRight: '12px'}}></span>सत्यापित कर रहे हैं...</> : '✅ OTP सत्यापित करें'} 
+                                </button> 
+                                <div style={{fontSize: '15px', marginTop: '20px'}}>OTP नहीं मिला?  
+                                    <button onClick={resendOtp} style={{background: 'none', border: 'none', color: 'var(--primary)', fontWeight: '600', fontSize: '15px'}}>पुनः भेजें</button> 
+                                </div> 
+                            </div> 
+                        </div> 
+                    </div> 
+                ); 
+            }; 
+ 
+            // User Role Selection Screen 
+            const RoleScreen = () => ( 
+                <div className="screen fade-in"> 
+                    <div className="header"> 
+                        <div className="header-title">👤 अपनी भूमिका चुनें</div> 
+                        <div className="header-subtitle">आप किस रूप में Smart Kisan का उपयोग करना चाहते हैं?</div> 
+                    </div> 
+                    <div className="content"> 
+                        {USER_ROLES.map(r => ( 
+                            <div key={r.id} className="card" onClick={() => setRole(r.id)}  
+                                style={{cursor: 'pointer', border: role === r.id ? '3px solid var(--primary)' : '1px solid var(--border)', background: role === r.id ? 'rgba(46,125,50,0.06)' : 'var(--card-bg)'}}> 
+                                <div style={{display: 'flex', alignItems: 'center', gap: '20px'}}> 
+                                    <div style={{fontSize: '56px'}}>{r.icon}</div> 
+                                    <div style={{flex: 1}}> 
+                                        <div style={{fontSize: '20px', fontWeight: '700', marginBottom: '4px'}}>{r.name}</div> 
+                                        <div style={{fontSize: '15px', color: 'var(--text-light)'}}>{r.desc}</div> 
+                                    </div> 
+                                    {role === r.id && <div style={{fontSize: '32px', color: 'var(--primary)'}}>✓</div>} 
+                                </div> 
+                            </div> 
+                        ))} 
+                        <button className="btn btn-primary" onClick={() => setScreen('profile-setup')} disabled={!role}> 
+                            🚀 {USER_ROLES.find(r => r.id === role)?.name || 'भूमिका'} के रूप में आगे बढ़ें 
+                        </button> 
+                        <button className="btn btn-text" onClick={() => continueAsGuest()} style={{marginTop: '15px'}}> 
+                            अभी प्रोफाइल नहीं बनाना (बाद में करेंगे) 
+                        </button> 
+                    </div> 
+                </div> 
+            ); 
+ 
+            // User Profile Setup Screen 
+            const ProfileSetupScreen = () => { 
+                const [name, setName] = useState(user?.name || ''); 
+                const [village, setVillage] = useState(user?.village || ''); 
+                const [district, setDistrict] = useState(user?.district || ''); 
+                const [land, setLand] = useState(user?.land || ''); // For farmer role 
+                const [selectedSkills, setSelectedSkills] = useState(user?.skills || []); // For labor role 
+ 
+                const handleSkillToggle = (skillId) => { 
+                    setSelectedSkills(prev => prev.includes(skillId) ? prev.filter(s => s !== skillId) : [...prev, skillId]); 
+                }; 
+ 
+                return ( 
+                    <div className="screen fade-in"> 
+                        <div className="header"> 
+                            <div className="header-title">📝 प्रोफाइल पूरी करें</div> 
+                            <div className="header-subtitle">अपनी जानकारी भरें</div> 
+                        </div> 
+                        <div className="content"> 
+                            <div className="card"> 
+                                <div className="form-group"> 
+                                    <label className="form-label" htmlFor="profile-name">👤 पूरा नाम *</label> 
+                                    <input id="profile-name" className="form-input" placeholder="रामलाल यादव" value={name} onChange={e => setName(e.target.value)} /> 
+                                </div> 
+                                <div className="form-group"> 
+                                    <label className="form-label" htmlFor="profile-village">🏘️ गाँव / शहर *</label> 
+                                    <input id="profile-village" className="form-input" placeholder="अपना गाँव" value={village} onChange={e => setVillage(e.target.value)} /> 
+                                </div> 
+                                <div className="form-group"> 
+                                    <label className="form-label" htmlFor="profile-district">🗺️ जिला *</label> 
+                                    <input id="profile-district" className="form-input" placeholder="भोपाल" value={district} onChange={e => setDistrict(e.target.value)} /> 
+                                </div> 
+                                 
+                                {role === 'farmer' && ( 
+                                    <div className="form-group"> 
+                                        <label className="form-label" htmlFor="profile-land">🌾 जमीन (एकर) *</label> 
+                                        <input type="number" id="profile-land" className="form-input" placeholder="5.5" value={land} onChange={e => setLand(e.target.value)} /> 
+                                    </div> 
+                                )} 
+ 
+                                {role === 'labor' && ( 
+                                    <div className="form-group"> 
+                                        <label className="form-label">🛠️ अपनी स्किल्स चुनें *</label> 
+                                        <div style={{display: 'flex', flexWrap: 'wrap', gap: '10px'}}> 
+                                            {LABOR_SKILLS.map(skill => ( 
+                                                <button key={skill.id} type="button" onClick={() => handleSkillToggle(skill.id)} 
+                                                    style={{padding: '10px 15px', borderRadius: '15px', border: `2px solid ${selectedSkills.includes(skill.id) ? 'var(--primary)' : 'var(--border)'}`, 
+                                                            background: selectedSkills.includes(skill.id) ? 'rgba(46,125,50,0.1)' : 'var(--bg)', cursor: 'pointer', display: 'flex', alignItems: 'center', gap: '5px'}}> 
+                                                    {skill.icon} {skill.name} 
+                                                </button> 
+                                            ))} 
+                                        </div> 
+                                    </div> 
+                                )} 
+                            </div> 
+                            <button className="btn btn-primary" onClick={() => saveProfile({ name, village, district, land: land || null, skills: selectedSkills || null })} 
+                                disabled={!name || !village || !district || (role === 'farmer' && !land) || (role === 'labor' && selectedSkills.length === 0) || loading}> 
+                                {loading ? <><span className="spinner" style={{width: '20px', height: '20px', borderWidth: '2px', marginRight: '12px'}}></span>सेव कर रहे हैं...</> : '🚀 Smart Kisan शुरू करें'} 
+                            </button> 
+                             <button className="btn btn-text" onClick={() => continueAsGuest()} style={{marginTop: '15px'}}> 
+                                अभी प्रोफाइल नहीं बनाना (बाद में करेंगे) 
+                            </button> 
+                        </div> 
+                    </div> 
+                ); 
+            }; 
+ 
+            // ==================== MAIN APP SCREENS ==================== 
+ 
+            // Home Dashboard Screen 
+            const HomeScreen = () => ( 
+                <div className="screen fade-in"> 
+                    <div className="header"> 
+                        <div style={{fontSize: '15px', opacity: 0.9}}>नमस्ते, {user?.name?.split(' ')[0] || (user?.isGuest ? 'गेस्ट' : 'किसान जी')}</div> 
+                        <div className="header-title"> 
+                            👋 Smart Kisan 
+                            <span className="live-badge" style={{marginLeft: '12px'}}>ULTIMATE AI</span> 
+                        </div> 
+                        <div style={{fontSize: '14px', opacity: 0.9}}> 
+                            📍 {weather?.city || 'लोड हो रहा है...'} |  
+                            {user?.land && ` 🌾 ${user.land} एकड़`} 
+                        </div> 
+                    </div> 
+ 
+                    <div className="content"> 
+                        {/* AI WEATHER + SATELLITE */} 
+                        <div className="card" style={{background: 'linear-gradient(135deg, #4299E1, #63B3ED)', color: 'white'}}> 
+                            <div style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center', marginBottom: '20px'}}> 
+                                <div> 
+                                    <div style={{fontSize: '64px', fontWeight: '800', lineHeight: 1}}>{weather?.temp || '--'}°C</div> 
+                                    <div style={{fontSize: '20px', fontWeight: '600'}}>{weather?.condition || 'मौसम लोड हो रहा है...'}</div> 
+                                    {weather?.rain > 0.5 ? ( 
+                                        <div style={{fontSize: '16px', fontWeight: '700', background: 'rgba(255,255,255,0.2)', padding: '8px 16px', borderRadius: '20px', marginTop: '12px'}}> 
+                                            🌧️ बारिश अलर्ट! 
+                                        </div> 
+                                    ) : ( 
+                                        <div style={{fontSize: '16px', fontWeight: '700', background: 'rgba(255,255,255,0.2)', padding: '8px 16px', borderRadius: '20px', marginTop: '12px'}}> 
+                                            ✅ स्प्रे के लिए अच्छा 
+                                        </div> 
+                                    )} 
+                                </div> 
+                                <div style={{fontSize: '96px'}}>{weather?.icon || '☁️'}</div> 
+                            </div> 
+                            <button className="btn btn-satellite" onClick={() => setActiveNav('satellite')}> 
+                                🛰️ सैटेलाइट & पूर्वानुमान 
+                            </button> 
+                        </div> 
+ 
+                        {/* AI CROP DOCTOR */} 
+                        <div className="card" style={{textAlign: 'center'}}> 
+                            <i className="fas fa-microscope" style={{fontSize: '64px', color: 'var(--ai-purple)', marginBottom: '20px'}}></i> 
+                            <h3 style={{fontSize: '24px', marginBottom: '16px'}}>🤖 AI फसल डॉक्टर</h3> 
+                            <button className="btn btn-ai" onClick={startCamera} style={{fontSize: '18px'}}> 
+                                📸 बीमारी/कीट पहचानें 
+                            </button> 
+                        </div> 
+                         
+                        {/* AI LABOR MARKETPLACE */} 
+                        {user?.role !== 'buyer' && ( // Only show labor market if not a buyer 
+                            <div className="card labor-card"> 
+                                <i className="fas fa-hard-hat" style={{fontSize: '64px', marginBottom: '20px'}}></i> 
+                                <h3 style={{fontSize: '24px', marginBottom: '16px'}}>👨‍🌾 AI मजदूर बाजार</h3> 
+                                <button className="btn btn-primary" onClick={() => setActiveNav('labor')} style={{background: 'white', color: 'var(--primary)'}}> 
+                                    🤝 मजदूर खोजें / काम दें 
+                                </button> 
+                            </div> 
+                        )} 
+ 
+                        {/* AGRI-INPUTS MARKETPLACE */} 
+                        <div className="card agri-input-card"> 
+                            <i className="fas fa-shopping-basket" style={{fontSize: '64px', marginBottom: '20px'}}></i> 
+                            <h3 style={{fontSize: '24px', marginBottom: '16px'}}>🛍️ कृषि उत्पाद बाजार</h3> 
+                            <button className="btn btn-primary" onClick={() => setActiveNav('inputs')} style={{background: 'white', color: 'var(--primary)'}}> 
+                                🌱 बीज, खाद, उपकरण खरीदें 
+                            </button> 
+                        </div> 
+ 
+                        {/* LIVE NEWS FEED */} 
+                        <div className="card notification-card"> 
+                            <h3 style={{fontSize: '22px', marginBottom: '20px', display: 'flex', alignItems: 'center', gap: '10px'}}> 
+                                <i className="fas fa-bell" style={{color: 'var(--ai-purple)'}}></i> कृषि समाचार (LIVE) 
+                            </h3> 
+                            {news.map((item) => ( 
+                                <div key={item.id} style={{padding: '16px 0', borderBottom: '1px solid rgba(0,0,0,0.1)', display: 'flex', alignItems: 'flex-start', gap: '15px'}}> 
+                                    <div style={{fontSize: '24px'}}> 
+                                        {item.type === 'msp' ? '💰' : item.type === 'weather' ? '🌦️' : item.type === 'scheme' ? '🏛️' : '💡'} 
+                                    </div> 
+                                    <div style={{flex: 1}}> 
+                                        <div style={{fontWeight: '700', fontSize: '16px'}}>{item.title}</div> 
+                                        <div className="news-time">{item.time}</div> 
+                                    </div> 
+                                </div> 
+                            ))} 
+                        </div> 
+ 
+                        {/* Community Forum */} 
+                        <div className="card"> 
+                            <h3 style={{fontSize: '22px', marginBottom: '20px', display: 'flex', alignItems: 'center', gap: '10px'}}> 
+                                <i className="fas fa-comments" style={{color: 'var(--primary)'}}></i> किसान मंच 
+                            </h3> 
+                            {communityPosts.map(post => ( 
+                                <div key={post.id} style={{padding: '16px 0', borderBottom: '1px solid var(--border)'}}> 
+                                    <div style={{fontWeight: '700', fontSize: '16px'}}>{post.question}</div> 
+                                    <div style={{fontSize: '14px', color: 'var(--text-light)', marginTop: '5px'}}> 
+                                        <i className="fas fa-user"></i> {post.author} <i className="fas fa-leaf" style={{marginLeft: '10px'}}></i> {post.crop} 
+                                        <span style={{marginLeft: '15px'}}><i className="fas fa-reply"></i> {post.replies} जवाब</span> 
+                                    </div> 
+                                </div> 
+                            ))} 
+                            <button className="btn btn-outline" style={{marginTop: '20px', width: '100%'}}> 
+                                ➕ नया सवाल पूछें 
+                            </button> 
+                        </div> 
+                    </div> 
+                </div> 
+            ); 
+             
+            // Satellite View Screen 
+            const SatelliteViewScreen = () => ( 
+                <div className="screen fade-in"> 
+                    <div className="header"> 
+                        <div className="header-title">🛰️ सैटेलाइट दृश्य</div> 
+                        <div className="header-subtitle">आपके खेत का LIVE हेल्थ मैप (NDVI)</div> 
+                    </div> 
+                    <div className="content"> 
+                        <div className="card"> 
+                            <img src={weather?.satellite || 'https://via.placeholder.com/400x200?text=Satellite+View'} alt="Satellite View" style={{width: '100%', borderRadius: '16px', marginBottom: '20px'}} /> 
+                            <h3 style={{fontSize: '22px', marginBottom: '12px'}}>फसल स्वास्थ्य विश्लेषण</h3> 
+                            <p style={{fontSize: '15px', color: 'var(--text-light)', marginBottom: '16px'}}> 
+                                AI द्वारा आपके खेत की फसल के स्वास्थ्य का विश्लेषण। NDVI (नॉर्मलाइज्ड डिफरेंस वेजिटेशन इंडेक्स) के आधार पर हरे और पीले धब्बे पहचानें। 
+                            </p> 
+                            <button className="btn btn-satellite" style={{width: '100%'}}> 
+                                📈 विस्तृत NDVI रिपोर्ट देखें 
+                            </button> 
+                        </div> 
+                        <div className="card"> 
+                            <h3 style={{fontSize: '22px', marginBottom: '16px'}}>5 दिन का कृषि मौसम पूर्वानुमान</h3> 
+                            <div style={{display: 'flex', justifyContent: 'space-around', textAlign: 'center', flexWrap: 'wrap'}}> 
+                                {['आज', 'कल', 'परसों', 'चौथे दिन', 'पांचवें दिन'].map((day, i) => ( 
+                                    <div key={i} style={{flex: '1 1 18%', minWidth: '80px', margin: '5px'}}> 
+                                        <div style={{fontSize: '18px', fontWeight: '600'}}>{day}</div> 
+                                        <div style={{fontSize: '48px'}}>☀️</div> /* Replace with actual forecast icons */ 
+                                        <div style={{fontSize: '16px', fontWeight: '700'}}>30°C</div> 
+                                    </div> 
+                                ))} 
+                            </div> 
+                        </div> 
+                    </div> 
+                </div> 
+            ); 
+ 
+            // Crop Stage Tracker Screen 
+            const CropStageScreen = () => ( 
+                <div className="screen fade-in"> 
+                    <div className="header"> 
+                        <div className="header-title">🌱 फसल स्टेज ट्रैकर</div> 
+                        <div className="header-subtitle">बुवाई से कटाई तक हर फसल का LIVE स्टेज</div> 
+                    </div> 
+                    <div className="content"> 
+                        {cropsUser.map(crop => ( 
+                            <div className="card crop-stage-card" key={crop.id}> 
+                                <div style={{display: 'flex', alignItems: 'center', gap: '20px', marginBottom: '20px'}}> 
+                                    <span style={{fontSize: '48px'}}>{crop.emoji}</span> 
+                                    <div style={{flex: 1}}> 
+                                        <div style={{fontSize: '22px', fontWeight: '800'}}>{crop.name}</div> 
+                                        <div style={{fontSize: '16px', color: 'rgba(255,255,255,0.9)'}}>वर्तमान स्टेज: {crop.stage}</div> 
+                                        <div style={{fontSize: '16px', color: 'var(--success)'}}>स्वास्थ्य: {crop.health}%</div> 
+                                    </div> 
+                                    <button className="btn btn-primary" style={{background: 'white', color: 'var(--primary)'}} onClick={() => updateCropStage(crop.id)}> 
+                                        अपडेट 
+                                    </button> 
+                                </div> 
+                                <div className="stage-progress"> 
+                                    <div className="stage-fill" style={{width: `${crop.health}%`}}></div> 
+                                </div> 
+                                <div style={{fontSize: '14px', color: 'rgba(255,255,255,0.8)'}}>अनुमानित उपज: {crop.expectedYield}</div> 
+                            </div> 
+                        ))} 
+                        <button className="btn btn-primary" style={{width: '100%', marginTop: '20px'}}> 
+                            ➕ नई फसल जोड़ें 
+                        </button> 
+                    </div> 
+                </div> 
+            ); 
+ 
+            // Soil Test Screen 
+            const SoilTestScreen = () => ( 
+                <div className="screen fade-in"> 
+                    <div className="header"> 
+                        <div className="header-title">🧪 मिट्टी टेस्ट</div> 
+                        <div className="header-subtitle">NPK रिपोर्ट और AI-आधारित सिफारिशें</div> 
+                    </div> 
+                    <div className="content"> 
+                        <div className="card soil-test-card" style={{textAlign: 'center'}}> 
+                            <div style={{fontSize: '72px', marginBottom: '24px'}}>🌍</div> 
+                            <h3 style={{fontSize: '24px', marginBottom: '20px', color: 'white'}}>आपकी मिट्टी की LIVE NPK रिपोर्ट</h3> 
+                            <div style={{display: 'grid', gridTemplateColumns: 'repeat(3, 1fr)', gap: '20px', marginBottom: '32px'}}> 
+                                {['N', 'P', 'K'].map(npk => ( 
+                                    <div key={npk}> 
+                                        <div style={{fontSize: '42px', fontWeight: '800', color: 'white'}}>{soilTest[npk]}</div> 
+                                        <div style={{fontSize: '14px', color: 'rgba(255,255,255,0.8)'}}>mg/kg {npk}</div> 
+                                        <div className="soil-gauge"> 
+                                            <div className="soil-npk" style={{width: `${(soilTest[npk] / SOIL_NPK_STANDARD[npk] * 100).toFixed(0)}%`, background: soilTest[npk] > SOIL_NPK_STANDARD[npk] * 0.8 ? 'var(--success)' : 'var(--warning)'}}> 
+                                            </div> 
+                                        </div> 
+                                    </div> 
+                                ))} 
+                            </div> 
+                            <button className="btn btn-primary" onClick={performSoilTest} disabled={loading} style={{background: 'white', color: 'var(--primary)'}}> 
+                                {loading ? 'टेस्ट हो रहा है...' : '📱 AI-आधारित फर्टिलाइजर सिफारिशें'} 
+                            </button> 
+                        </div> 
+                        <div className="card"> 
+                            <h3 style={{fontSize: '22px', marginBottom: '16px'}}>मिट्टी जांच कैसे करें?</h3> 
+                            <p style={{fontSize: '16px', color: 'var(--text-light)'}}> 
+                                अपने खेत से मिट्टी का नमूना लें और नजदीकी कृषि केंद्र पर जमा करें या हमारे ऐप से अनुरोध करें। 
+                            </p> 
+                        </div> 
+                    </div> 
+                </div> 
+            ); 
+ 
+            // Labor Marketplace Screen 
+            const LaborMarketplaceScreen = () => ( 
+                <div className="screen fade-in"> 
+                    <div className="header"> 
+                        <div className="header-title">👨‍🌾 AI मजदूर बाजार</div> 
+                        <div className="header-subtitle">खेत में काम के लिए AI-मैचिंग मजदूर</div> 
+                    </div> 
+                    <div className="content"> 
+                        <div className="card"> 
+                            <h3 style={{fontSize: '22px', marginBottom: '20px'}}>मजदूर खोजें</h3> 
+                            <input className="form-input" placeholder="काम का प्रकार (जैसे बुवाई, कटाई)" /> 
+                            <input className="form-input" type="number" placeholder="मजदूरों की संख्या" /> 
+                            <button className="btn btn-ai" style={{width: '100%'}}> 
+                                🤖 AI मैचिंग मजदूर खोजें 
+                            </button> 
+                        </div> 
+                        <div className="card"> 
+                            <h3 style={{fontSize: '22px', marginBottom: '20px'}}>आपके जॉब पोस्ट</h3> 
+                            {/* Example posts */} 
+                            <div style={{padding: '16px 0', borderBottom: '1px solid var(--border)'}}> 
+                                <div style={{fontWeight: '700', fontSize: '18px'}}>गेहूं की कटाई</div> 
+                                <div style={{fontSize: '15px', color: 'var(--text-light)'}}>5 मजदूर चाहिए - 2 दिन के लिए</div> 
+                                <div style={{fontSize: '14px', color: 'var(--success)', marginTop: '8px'}}>✅ 3 मैच मिले</div> 
+                            </div> 
+                        </div> 
+                        <div className="card"> 
+                            <h3 style={{fontSize: '22px', marginBottom: '20px'}}>उपलब्ध मजदूर</h3> 
+                            {/* Example labor availability */} 
+                            <div style={{padding: '16px 0', borderBottom: '1px solid var(--border)'}}> 
+                                <div style={{fontWeight: '700', fontSize: '18px'}}>रामलाल (बुवाई का विशेषज्ञ)</div> 
+                                <div style={{fontSize: '15px', color: 'var(--text-light)'}}>उपलब्ध: आज | लोकेशन: 5km दूर</div> 
+                                <button className="btn btn-primary" style={{marginTop: '10px', width: 'auto', padding: '10px 20px', fontSize: '14px'}}> 
+                                    संपर्क करें 
+                                </button> 
+                            </div> 
+                        </div> 
+                    </div> 
+                </div> 
+            ); 
+ 
+            // Agri Inputs Marketplace Screen 
+            const AgriInputsMarketplaceScreen = () => ( 
+                <div className="screen fade-in"> 
+                    <div className="header"> 
+                        <div className="header-title">🛍️ कृषि उत्पाद बाजार</div> 
+                        <div className="header-subtitle">बीज, खाद, उपकरण | AI सिफारिशें</div> 
+                    </div> 
+                    <div className="content"> 
+                        <div className="card"> 
+                            <h3 style={{fontSize: '22px', marginBottom: '20px'}}>AI-आधारित उत्पाद सिफारिशें</h3> 
+                            <p style={{fontSize: '16px', color: 'var(--text-light)', marginBottom: '20px'}}> 
+                                आपकी खेत की जानकारी और फसल के आधार पर सर्वोत्तम उत्पादों की सिफारिश। 
+                            </p> 
+                            <button className="btn btn-ai" style={{width: '100%'}}> 
+                                🤖 मेरी सिफारिशें देखें 
+                            </button> 
+                        </div> 
+                        <div className="card"> 
+                            <h3 style={{fontSize: '22px', marginBottom: '20px'}}>उपलब्ध उत्पाद</h3> 
+                            {AGRI_PRODUCTS_MOCK.map(product => ( 
+                                <div key={product.id} style={{display: 'flex', alignItems: 'center', gap: '20px', padding: '16px 0', borderBottom: '1px solid var(--border)'}}> 
+                                    <img src={product.img} alt={product.name} style={{width: '60px', height: '60px', borderRadius: '12px', objectFit: 'cover'}} /> 
+                                    <div style={{flex: 1}}> 
+                                        <div style={{fontWeight: '700', fontSize: '18px'}}>{product.name}</div> 
+                                        <div style={{fontSize: '15px', color: 'var(--text-light)'}}>{product.category}</div> 
+                                    </div> 
+                                    <div style={{textAlign: 'right'}}> 
+                                        <div style={{fontWeight: '700', fontSize: '18px'}}>₹{product.price}</div> 
+                                        <div style={{fontSize: '14px', color: 'var(--text-light)'}}>/ {product.unit}</div> 
+                                        <button className="btn btn-primary" style={{marginTop: '10px', width: 'auto', padding: '10px 20px', fontSize: '14px'}}> 
+                                            खरीदें 
+                                        </button> 
+                                    </div> 
+                                </div> 
+                            ))} 
+                        </div> 
+                    </div> 
+                </div> 
+            ); 
+ 
+            // Mandi Rates Screen (Adapted from previous code) 
+            const MandiScreen = () => ( 
+                <div className="screen fade-in"> 
+                    <div className="header"> 
+                        <div className="header-title">🛒 मंडी भाव & बाजार</div> 
+                        <div className="header-subtitle">LIVE रेट्स | MSP | खरीद-बिक्री</div> 
+                    </div> 
+                    <div className="content"> 
+                        <div className="grid-2" style={{marginBottom: '28px'}}> 
+                            <div className="card" style={{background: 'linear-gradient(135deg, var(--primary), var(--primary-light))', color: 'white', textAlign: 'center', cursor: 'pointer'}}  
+                                onClick={() => user && !user.isGuest ? window.open('https://wa.me/919876543210?text=मुझे फसल बेचनी है - Smart Kisan ऐप से संपर्क', '_blank') : alert('यह सुविधा केवल लॉग इन उपयोगकर्ताओं के लिए उपलब्ध है। कृपया लॉगिन करें।')}> 
+                                <div style={{fontSize: '56px', marginBottom: '20px'}}>📤</div> 
+                                <div style={{fontWeight: '700', fontSize: '20px'}}>अपनी फसल बेचें</div> 
+                                <div style={{fontSize: '14px', opacity: 0.9}}>WhatsApp पर पोस्ट करें</div> 
+                            </div> 
+                            <div className="card" style={{background: 'linear-gradient(135deg, #60A5FA, var(--satellite-blue))', color: 'white', textAlign: 'center', cursor: 'pointer'}} 
+                                onClick={() => user && !user.isGuest ? alert('खरीदें ऑप्शन जल्द आ रहा है!') : alert('यह सुविधा केवल लॉग इन उपयोगकर्ताओं के लिए उपलब्ध है। कृपया लॉगिन करें।')}> 
+                                <div style={{fontSize: '56px', marginBottom: '20px'}}>📥</div> 
+                                <div style={{fontWeight: '700', fontSize: '20px'}}>फसल खरीदें</div> 
+                                <div style={{fontSize: '14px', opacity: 0.9}>नजदीकी किसानों से संपर्क करें</div> 
+                            </div> 
+                        </div> 
+                        <div className="card"> 
+                            <h3 style={{fontWeight: '700', fontSize: '22px', marginBottom: '24px'}}>📊 सभी फसलों के भाव (LIVE)</h3> 
+                            {mandiPrices.map(crop => ( 
+                                <div key={crop.id} style={{display: 'flex', justifyContent: 'space-between', alignItems: 'center', padding: '20px 0', borderBottom: '1px solid var(--border)'}}> 
+                                    <div style={{display: 'flex', alignItems: 'center', gap: '20px'}}> 
+                                        <span style={{fontSize: '44px'}}>{crop.emoji}</span> 
+                                        <div> 
+                                            <div style={{fontWeight: '700', fontSize: '20px'}}>{crop.name}</div> 
+                                            <div style={{fontSize: '14px', color: 'var(--text-light)'}}>{crop.location}</div> 
+                                        </div> 
+                                    </div> 
+                                    <div style={{textAlign: 'right'}}> 
+                                        <div style={{fontWeight: '700', fontSize: '32px', color: 'var(--primary)'}}>₹{crop.price}</div> 
+                                        <div className={`price-change-${crop.trend}`} style={{fontSize: '16px', fontWeight: '700'}}> 
+                                            {crop.change} 
+                                        </div> 
+                                    </div> 
+                                </div> 
+                            ))} 
+                        </div> 
+                    </div> 
+                </div> 
+            ); 
+ 
+            // Schemes Screen (Adapted from previous code) 
+            const SchemesScreen = () => ( 
+                <div className="screen fade-in"> 
+                    <div className="header"> 
+                        <div className="header-title">🏛️ सरकारी योजनाएं 2025</div> 
+                        <div className="header-subtitle">PM-KISAN, PMFBY, KCC, e-NAM</div> 
+                    </div> 
+                    <div className="content"> 
+                        {GOVERNMENT_SCHEMES_MOCK.map(scheme => ( 
+                            <div key={scheme.id} className="card" style={{background: 'linear-gradient(135deg, var(--primary-light), var(--primary))', color: 'white', cursor: 'pointer', marginBottom: '20px'}} 
+                                onClick={() => { setModalContent(<SchemeDetail scheme={scheme} onClose={() => setShowModal(false)} />); setShowModal(true); }}> 
+                                <div style={{display: 'flex', alignItems: 'center', gap: '20px'}}> 
+                                    <span style={{fontSize: '56px'}}>{scheme.icon}</span> 
+                                    <div style={{flex: 1}}> 
+                                        <div style={{fontSize: '22px', fontWeight: '700', marginBottom: '4px'}}>{scheme.name}</div> 
+                                        <div style={{fontSize: '16px'}}>{scheme.amount}</div> 
+                                    </div> 
+                                </div> 
+                            </div> 
+                        ))} 
+                    </div> 
+                </div> 
+            ); 
+ 
+            // Scheme Detail Modal Content 
+            const SchemeDetail = ({ scheme, onClose }) => ( 
+                <div> 
+                    <div style={{textAlign: 'center', marginBottom: '32px'}}> 
+                        <div style={{fontSize: '72px', marginBottom: '16px'}}>{scheme.icon}</div> 
+                        <div style={{fontSize: '26px', fontWeight: '800', marginBottom: '8px'}}>{scheme.full}</div> 
+                        <div style={{fontSize: '20px', color: 'var(--primary)', fontWeight: '700'}}>{scheme.amount}</div> 
+                    </div> 
+ 
+                    <div style={{marginBottom: '24px'}}> 
+                        <div style={{fontWeight: '700', fontSize: '18px', marginBottom: '16px'}}>✨ मुख्य लाभ</div> 
+                        {scheme.benefits?.map((benefit, i) => ( 
+                            <div key={i} style={{display: 'flex', gap: '12px', marginBottom: '12px', padding: '12px', background: 'rgba(46,125,50,0.1)', borderRadius: '12px'}}> 
+                                <span style={{fontSize: '20px'}}>✓</span> 
+                                <span style={{fontSize: '16px'}}>{benefit}</span> 
+                            </div> 
+                        ))} 
+                    </div> 
+ 
+                    <div style={{background: 'rgba(46,125,50,0.15)', padding: '20px', borderRadius: '16px', marginBottom: '28px', textAlign: 'center'}}> 
+                        <div style={{fontSize: '16px', fontWeight: '600', marginBottom: '12px'}}>📞 हेल्पलाइन</div> 
+                        <div style={{fontSize: '24px', fontWeight: '800', color: 'var(--primary)', marginBottom: '8px'}}> 
+                            {scheme.helpline} 
+                        </div> 
+                        <div style={{fontSize: '14px', color: 'rgba(0,0,0,0.8)'}}>🌐 <a href={scheme.website} target="_blank" rel="noopener noreferrer" style={{color: 'var(--primary)'}}>{scheme.website}</a></div> 
+                    </div> 
+ 
+                    <div style={{display: 'flex', gap: '16px'}}> 
+                        <a href={scheme.website} target="_blank" rel="noopener noreferrer" className="btn btn-primary" style={{flex: 1}}>आवेदन करें</a> 
+                        <button className="btn btn-outline" style={{flex: 1}} onClick={onClose}>बंद करें</button> 
+                    </div> 
+                </div> 
+            ); 
+ 
+            // Profile Screen (Adapted from previous code) 
+            const ProfileScreen = () => { 
+                const handleLogout = async () => { 
+                    if (firebaseApp && auth && auth.signOut) { 
+                        await auth.signOut(); 
+                    } 
+                    setUser(null); 
+                    setPhone(''); 
+                    setOtp(['','','','','','']); 
+                    setRole(''); 
+                    setConfirmationResult(null); 
+                    setScreen('language'); 
+                }; 
+ 
+                return ( 
+                    <div className="screen fade-in"> 
+                        <div style={{background: 'linear-gradient(135deg, var(--primary), var(--primary-dark))', color: 'white', padding: '80px 24px 48px', textAlign: 'center'}}> 
+                            <div style={{width: '120px', height: '120px', borderRadius: '50%', background: 'rgba(255,255,255,0.2)', margin: '0 auto 24px', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '64px', backdropFilter: 'blur(10px)'}}> 
+                                {user?.isGuest ? '👤' : USER_ROLES.find(r => r.id === user?.role)?.icon || '👤'} 
+                            </div> 
+                            <div style={{fontSize: '28px', fontWeight: '800', marginBottom: '12px'}}>{user?.name || (user?.isGuest ? 'गेस्ट यूजर' : 'किसान यूजर')}</div> 
+                            <div style={{fontSize: '16px', opacity: 0.95, marginBottom: '8px'}}>{user?.isGuest ? 'अतिथि मोड' : `+91 ${user?.phone}`}</div> 
+                            <div style={{fontSize: '16px', opacity: 0.95}}> 
+                                📍 {user?.village || 'गाँव'}, {user?.district || 'जिला'} 
+                                {user?.land && <span> | 🌾 {user.land} एकड़</span>} 
+                                {user?.skills && user.skills.length > 0 && <span> | 🛠️ {user.skills.map(sId => LABOR_SKILLS.find(s => s.id === sId)?.name).join(', ')}</span>} 
+                            </div> 
+                        </div> 
+ 
+                        <div className="content"> 
+                            {!user?.isGuest && ( 
+                                <div className="card" style={{cursor: 'pointer', marginBottom: '16px'}} onClick={() => {/* Implement edit profile logic */ alert('प्रोफाइल संपादित करें जल्द ही आ रहा है!')}}> 
+                                    <div style={{display: 'flex', alignItems: 'center', gap: '20px'}}> 
+                                        <div style={{width: '52px', height: '52px', borderRadius: '16px', background: 'var(--bg)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '24px'}}>✏️</div> 
+                                        <div style={{flex: 1}}> 
+                                            <div style={{fontWeight: '700', fontSize: '18px'}}>प्रोफाइल संपादित करें</div> 
+                                            <div style={{fontSize: '15px', color: 'var(--text-light)'}}>अपनी जानकारी अपडेट करें</div> 
+                                        </div> 
+                                        <div style={{fontSize: '24px', color: 'var(--text-light)'}}>→</div> 
+                                    </div> 
+                                </div> 
+                            )} 
+ 
+                            <div className="card" style={{cursor: 'pointer', marginBottom: '16px'}} onClick={() => setScreen('language')}> 
+                                <div style={{display: 'flex', alignItems: 'center', gap: '20px'}}> 
+                                    <div style={{width: '52px', height: '52px', borderRadius: '16px', background: 'var(--bg)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontSize: '24px'}}>🌐</div> 
+                                    <div style={{flex: 1}}> 
+                                        <div style={{fontWeight: '700', fontSize: '18px'}}>भाषा बदलें</div> 
+                                        <div style={{fontSize: '15px', color: 'var(--text-light)'}}>हिंदी / मराठी / English</div> 
+                                    </div> 
+                                    <div style={{fontSize: '24px', color: 'var(--text-light)'}}>→</div> 
+                                </div> 
+                            </div> 
+ 
+                            {!user?.isGuest ? ( 
+                                <button className="btn btn-outline" style={{marginTop: '20px'}} onClick={handleLogout}> 
+                                    🚪 लॉग आउट 
+                                </button> 
+                            ) : ( 
+                                <button className="btn btn-primary" style={{marginTop: '20px'}} onClick={() => setScreen('login')}> 
+                                    🔑 लॉगिन करें 
+                                </button> 
+                            )} 
+                        </div> 
+                    </div> 
+                ); 
+            }; 
+ 
+ 
+            // ==================== MAIN RENDER LOGIC ==================== 
+            const renderScreenContent = () => { 
+                const authScreens = { 
+                    'splash': <SplashScreen />, 
+                    'language': <LanguageScreen />, 
+                    'login': <LoginScreen />, 
+                    'otp': <OTPScreen />, 
+                    'role': <RoleScreen />, 
+                    'profile-setup': <ProfileSetupScreen /> 
+                }; 
+                if (authScreens[screen]) return authScreens[screen]; 
+                 
+                // Main app screens (only accessible after login or as guest) 
+                const mainScreens = { 
+                    'home': <HomeScreen />, 
+                    'satellite': <SatelliteViewScreen />, 
+                    'crops': <CropStageScreen />, 
+                    'soil': <SoilTestScreen />, 
+                    'labor': <LaborMarketplaceScreen />, 
+                    'inputs': <AgriInputsMarketplaceScreen />, 
+                    'market': <MandiScreen />, 
+                    'schemes': <SchemesScreen />, 
+                    'profile': <ProfileScreen /> 
+                }; 
+                return mainScreens[activeNav] || <HomeScreen />; // Fallback to home 
+            }; 
+ 
+            // Camera Modal Component 
+            const CameraModal = () => ( 
+                <div className="camera-modal" onClick={stopCamera}> 
+                    <video ref={videoRef} id="camera-video" autoPlay playsInline style={{width: '100%', height: 'calc(100% - 100px)'}}></video> 
+                    <canvas ref={canvasRef} style={{display: 'none'}}></canvas> 
+                     
+                    <div className="camera-controls"> 
+                        <button className="btn camera-action-btn" onClick={stopCamera}>❌ बंद करें</button> 
+                        <button className="capture-btn" onClick={captureAndAnalyzeDisease} disabled={loading}> 
+                            {loading ? <span className="spinner" style={{width: '30px', height: '30px', borderWidth: '3px', borderTopColor: 'var(--ai-purple)'}}></span> : '📸'} 
+                        </button> 
+                        <button className="btn camera-action-btn" onClick={captureAndAnalyzeDisease} disabled={loading}> 
+                            ✨ AI विश्लेषण 
+                        </button> 
+                    </div> 
+                     
+                    {diseaseResult && ( 
+                        <div style={{position: 'absolute', bottom: '120px', left: '50%', transform: 'translateX(-50%)', background: 'rgba(0,0,0,0.9)', color: 'white', padding: '24px', borderRadius: '24px', maxWidth: '90%', textAlign: 'center'}}> 
+                            <div style={{fontSize: '32px', fontWeight: '800', marginBottom: '12px'}}>{diseaseResult.icon} {diseaseResult.disease}</div> 
+                            <div style={{fontSize: '18px', marginBottom: '16px'}}>आत्मविश्वास: {diseaseResult.confidence}%</div> 
+                            <p style={{fontSize: '16px', lineHeight: '1.5'}}>{diseaseResult.solution}</p> 
+                            <button className="btn btn-ai" style={{marginTop: '20px'}} onClick={() => setDiseaseResult(null)}>समझ गया</button> 
+                        </div> 
+                    )} 
+                </div> 
+            ); 
+ 
+            // Main App Container 
+            return ( 
+                <div className="app"> 
+                    {renderScreenContent()} 
+                     
+                    {/* Voice Assistant Button (Visible only on main app screens for logged-in users or guests) */} 
+                    {user && (screen === 'home' || activeNav !== 'home') && ( 
+                        <button className={`voice-btn ${voiceActive ? 'voice-listening' : ''}`} onClick={startVoice}> 
+                            <i className="fas fa-microphone"></i> 
+                        </button> 
+                    )} 
+                     
+                    {/* Camera Modal */} 
+                    {cameraActive && <CameraModal />} 
+                     
+                    {/* Global Modal */} 
+                    {showModal && ( 
+                        <div className="modal" onClick={() => setShowModal(false)}> 
+                            <div className="modal-content" onClick={e => e.stopPropagation()}> 
+                                {modalContent} 
+                            </div> 
+                        </div> 
+                    )} 
+ 
+                    {/* Bottom Navigation (Visible only on main app screens for logged-in users or guests) */} 
+                    {user && (screen === 'home' || activeNav !== 'home') && ( 
+                        <div className="nav"> 
+                            <div className={`nav-item ${activeNav === 'home' ? 'active' : ''}`} onClick={() => setActiveNav('home')}> 
+                                <div className="nav-icon"><i className="fas fa-home"></i></div><div>होम</div> 
+                            </div> 
+                            <div className={`nav-item ${activeNav === 'crops' ? 'active' : ''}`} onClick={() => setActiveNav('crops')}> 
+                                <div className="nav-icon"><i className="fas fa-seedling"></i></div><div>फसल</div> 
+                            </div> 
+                            <div className={`nav-item ${activeNav === 'labor' ? 'active' : ''}`} onClick={() => setActiveNav('labor')}> 
+                                <div className="nav-icon"><i className="fas fa-hard-hat"></i></div><div>मजदूर</div> 
+                            </div> 
+                            <div className={`nav-item ${activeNav === 'inputs' ? 'active' : ''}`} onClick={() => setActiveNav('inputs')}> 
+                                <div className="nav-icon"><i className="fas fa-shopping-basket"></i></div><div>उत्पाद</div> 
+                            </div> 
+                            <div className={`nav-item ${activeNav === 'profile' ? 'active' : ''}`} onClick={() => setActiveNav('profile')}> 
+                                <div className="nav-icon"><i className="fas fa-user-circle"></i></div><div>प्रोफाइल</div> 
+                            </div> 
+                        </div> 
+                    )} 
+                </div> 
+            ); 
+        } 
+ 
+        // Render the main App component 
+        ReactDOM.render(<UltimateApp />, document.getElementById('root')); 
+    </script> 
+</body> 
+</html> 
+
+ 
